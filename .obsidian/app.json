@@ -1,0 +1,19 @@
+{
+  "userIgnoreFilters": [
+    "agents/",
+    "commands/",
+    "hooks/",
+    "skills/",
+    "_templates/",
+    "README.md",
+    "CLAUDE.md",
+    "WIKI.md",
+    "Welcome.md",
+    "wiki/_archive/",
+    "wiki/log.md",
+    "wiki/hot.md",
+    "wiki/overview.md"
+  ],
+  "alwaysUpdateLinks": true,
+  "attachmentFolderPath": "Attachments"
+}
